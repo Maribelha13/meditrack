@@ -15,7 +15,7 @@ public class AppointmentController {
 
     private final AppointmentService appointmentService;
 
-    // Inyección de dependencias por constructor
+
     public AppointmentController(AppointmentService appointmentService) {
         this.appointmentService = appointmentService;
     }
