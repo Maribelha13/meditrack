@@ -12,7 +12,7 @@ import java.util.List;
 @Service
 public class AppointmentService {
 
-    // Simulación de datos en memoria (3 citas válidas y 2 inválidas)
+
     private final List<Appointment> appointmentsData = Arrays.asList(
             // Válida 1
             new Appointment("A1", "Carlos Pérez", "cardiología", 45.0, List.of("carlos@gmail.com")),
